@@ -1,5 +1,15 @@
 # RL-Swarm на OCTA Space — Быстрый старт
 
+> [!IMPORTANT]
+> Этот репозиторий сохранён как исторический read-only snapshot и больше не
+> поддерживается. Полезные границы работы с identity/login-файлами перенесены с
+> точным provenance в
+> [`gensyn-docker-multi`](https://github.com/ashishki/gensyn-docker-multi/blob/dabd4bf95ddead02844dd7b67bfec6cbe38b599f/docs/MIGRATED_OPERATIONS_NOTES.md).
+> Цены, hardware, marketplace URLs, команды установки и поведение RL-Swarm могли
+> измениться; перед изменением хоста сверяйтесь с текущей официальной
+> документацией. Здесь не заявляется актуальная совместимость или поддержка
+> OCTA/Gensyn.
+
 [![GitHub](https://img.shields.io/badge/Repo-gensyn--ai/rl--swarm-blue?logo=github)](https://github.com/gensyn-ai/rl-swarm)
 [![OCTA](https://img.shields.io/badge/OCTA-BlockAssist-orange)](https://marketplace.octa.space/compute?app=faed0e0d-0ace-4826-bab6-49870ffbf325)
 
